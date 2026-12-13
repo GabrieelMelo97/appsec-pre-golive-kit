@@ -5,6 +5,8 @@
 ![Standards](https://img.shields.io/badge/OWASP-2025%2F2026%20%7C%20ASVS%205.0-red.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
+**Português (BR) · [English](./README.en.md)**
+
 > **Resumo Executivo:** Kit completo de segurança pré-go-live (**26 seções, 87 controles bloqueantes**) + **Agent Skill (`appsec-vuln-reference`)** pronta para uso em agentes de engenharia, combinando AppSec moderno (OWASP 2025/2026, ASVS 5.0, APIs REST/GraphQL/gRPC/M2M), defesa contra **atacantes usando LLMs/agentes autônomos**, segurança de **LLMs/Agentes/MCP** e um **Anexo Financeiro modular (Perfis A/B/C)** para fintechs, ledger, antifraude e Pix.
 
 ---
